@@ -1,0 +1,23 @@
+# Large binary files
+*.zip
+*.tar.gz
+*.rar
+
+# Images (large)
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

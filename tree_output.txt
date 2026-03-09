@@ -1,0 +1,2048 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 1EC6-E9C3
+D:.
+¦   tree_output.txt
+¦   
++---Computer Vision
+¦       AutoML_Vision_Damaged_Car_Parts.md
+¦       city.png
+¦       classifying_images_using_data_augmentation.ipynb
+¦       classifying_images_using_dropout_and_batchnorm_layer.ipynb
+¦       classifying_images_with_a_linear_model.ipynb
+¦       classifying_images_with_a_nn_and_dnn_model.ipynb
+¦       classifying_images_with_pre-built_tf_container_on_vertex_ai.ipynb
+¦       Cloud_Vision_API_Portfolio.md
+¦       dEPRECATED USER MANAGE NOTEBOOK.png
+¦       Distributed_Training_tf_distribute.md
+¦       donuts.png
+¦       OCR_Translation_Pipeline_Portfolio.md
+¦       selfie.png
+¦       student_00_2069ccec634b.zip
+¦       vertex_ai_mnist_lab_notes.md
+¦       
++---FULL STACK GOOGLE ADVANCE ML
+¦   +---training-data-analyst-master
+¦       +---blogs
+¦       ¦   +---babyweight
+¦       ¦   ¦   ¦   babyweight.ipynb
+¦       ¦   ¦   ¦   preproc_tft.ipynb
+¦       ¦   ¦   ¦   train_deploy.ipynb
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---application
+¦       ¦   ¦   ¦       appengine_config.py
+¦       ¦   ¦   ¦       main.py
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---babyweight
+¦       ¦   ¦       ¦   setup.py
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---trainer
+¦       ¦   ¦               model.py
+¦       ¦   ¦               task.py
+¦       ¦   ¦               __init__.py
+¦       ¦   ¦               
+¦       ¦   +---babyweight_keras
+¦       ¦   ¦   ¦   babyweight.ipynb
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---trainer
+¦       ¦   ¦           model.py
+¦       ¦   ¦           task.py
+¦       ¦   ¦           __init__.py
+¦       ¦   ¦           
+¦       ¦   +---babyweight_tft
+¦       ¦   ¦       babyweight_tft_keras_01.ipynb
+¦       ¦   ¦       babyweight_tft_keras_02.ipynb
+¦       ¦   ¦       
+¦       ¦   +---batch_normalization
+¦       ¦   ¦   ¦   estimator_batch_normalization.ipynb
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---mnist_classifier
+¦       ¦   ¦       ¦   setup.py
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---trainer
+¦       ¦   ¦               model.py
+¦       ¦   ¦               task.py
+¦       ¦   ¦               
+¦       ¦   +---batch_predictions
+¦       ¦   ¦       batch_predictions_keras.ipynb
+¦       ¦   ¦       
+¦       ¦   +---beamadvent
+¦       ¦   ¦       day1a.py
+¦       ¦   ¦       day1b.py
+¦       ¦   ¦       day2a.py
+¦       ¦   ¦       day2b.py
+¦       ¦   ¦       day3a.py
+¦       ¦   ¦       day3b.py
+¦       ¦   ¦       
+¦       ¦   +---bigquery_datascience
+¦       ¦   ¦       bigquery_datascience.ipynb
+¦       ¦   ¦       bigquery_tensorflow.ipynb
+¦       ¦   ¦       
+¦       ¦   +---bitcoin_network
+¦       ¦   ¦       visualizing_the_10000_pizza_bitcoin_network.ipynb
+¦       ¦   ¦       
+¦       ¦   +---bqml
+¦       ¦   ¦       online_prediction.ipynb
+¦       ¦   ¦       taxifare_bqml.ipynb
+¦       ¦   ¦       
+¦       ¦   +---df_linear_opt
+¦       ¦   ¦       generate_input.py
+¦       ¦   ¦       linearopt.py
+¦       ¦   ¦       
+¦       ¦   +---endpointslambda
+¦       ¦   ¦   ¦   lambdafunctioninline.py
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---aeflex-endpoints
+¦       ¦   ¦           main.py
+¦       ¦   ¦           
+¦       ¦   +---explainable_ai
+¦       ¦   ¦       AI_Explanations_on_CAIP.ipynb
+¦       ¦   ¦       
+¦       ¦   +---form_parser
+¦       ¦   ¦       formparsing.ipynb
+¦       ¦   ¦       
+¦       ¦   +---gcp_forecasting
+¦       ¦   ¦   ¦   gcp_time_series_forecasting.ipynb
+¦       ¦   ¦   ¦   scalable_time_series.py
+¦       ¦   ¦   ¦   time_series.py
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---tf_module
+¦       ¦   ¦       ¦   setup.py
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---trainer
+¦       ¦   ¦               model.py
+¦       ¦   ¦               task.py
+¦       ¦   ¦               __init__.py
+¦       ¦   ¦               
+¦       ¦   +---ghcn
+¦       ¦   ¦       ghcn_on_bq.ipynb
+¦       ¦   ¦       
+¦       ¦   +---goes16
+¦       ¦   ¦   +---maria
+¦       ¦   ¦       ¦   create_image.py
+¦       ¦   ¦       ¦   create_seattle.py
+¦       ¦   ¦       ¦   hurricanes2017.ipynb
+¦       ¦   ¦       ¦   setup.py
+¦       ¦   ¦       ¦   __init__.py
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---hurricanes
+¦       ¦   ¦               goes_to_jpeg.py
+¦       ¦   ¦               __init__.py
+¦       ¦   ¦               
+¦       ¦   +---housing_prices
+¦       ¦   ¦       cloud-ml-housing-prices-hp-tuning.ipynb
+¦       ¦   ¦       cloud-ml-housing-prices.ipynb
+¦       ¦   ¦       
+¦       ¦   +---hparam
+¦       ¦   ¦   ¦   setup.py
+¦       ¦   ¦   ¦   __init__.py
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---trainer
+¦       ¦   ¦           flow.py
+¦       ¦   ¦           __init__.py
+¦       ¦   ¦           
+¦       ¦   +---inference
+¦       ¦   ¦   +---flights
+¦       ¦   ¦           compose_shards.py
+¦       ¦   ¦           csv_to_infapi.py
+¦       ¦   ¦           
+¦       ¦   +---integrated_gradients
+¦       ¦   ¦       integrated_gradients.ipynb
+¦       ¦   ¦       
+¦       ¦   +---landsat
+¦       ¦   ¦       dfndvi.py
+¦       ¦   ¦       ndvi.py
+¦       ¦   ¦       setup.py
+¦       ¦   ¦       
+¦       ¦   +---lightning
+¦       ¦   ¦   ¦   1_explore.ipynb
+¦       ¦   ¦   ¦   2_sklearn.ipynb
+¦       ¦   ¦   ¦   3_convnet.ipynb
+¦       ¦   ¦   ¦   setup.py
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---ltgpred
+¦       ¦   ¦       ¦   __init__.py
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---goesutil
+¦       ¦   ¦       ¦       goesio.py
+¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---preproc
+¦       ¦   ¦       ¦       create_dataset.py
+¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---trainer
+¦       ¦   ¦               boxdef.py
+¦       ¦   ¦               convnet.py
+¦       ¦   ¦               dnn.py
+¦       ¦   ¦               resnet.py
+¦       ¦   ¦               train_cnn.py
+¦       ¦   ¦               train_skl.py
+¦       ¦   ¦               __init__.py
+¦       ¦   ¦               
+¦       ¦   +---microservices-demo-1
+¦       ¦   ¦   +---src
+¦       ¦   ¦       +---emailservice
+¦       ¦   ¦       ¦       demo_pb2.py
+¦       ¦   ¦       ¦       demo_pb2_grpc.py
+¦       ¦   ¦       ¦       email_client.py
+¦       ¦   ¦       ¦       email_server.py
+¦       ¦   ¦       ¦       logger.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---loadgenerator
+¦       ¦   ¦       ¦       locustfile.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---recommendationservice
+¦       ¦   ¦               client.py
+¦       ¦   ¦               demo_pb2.py
+¦       ¦   ¦               demo_pb2_grpc.py
+¦       ¦   ¦               logger.py
+¦       ¦   ¦               recommendation_server.py
+¦       ¦   ¦               
+¦       ¦   +---ncaa
+¦       ¦   ¦   ¦   ncaa_feateng.ipynb
+¦       ¦   ¦   ¦   ncaa_feateng_solution.ipynb
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---dataflow
+¦       ¦   ¦           play_by_play.py
+¦       ¦   ¦           
+¦       ¦   +---nexrad2
+¦       ¦   ¦   +---visualize
+¦       ¦   ¦           plot_pngs.py
+¦       ¦   ¦           radardata.ipynb
+¦       ¦   ¦           
+¦       ¦   +---pandas-pvtkey
+¦       ¦   ¦   ¦   nokey_query.py
+¦       ¦   ¦   ¦   pkg_query.py
+¦       ¦   ¦   ¦   query.py
+¦       ¦   ¦   ¦   setup.py
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---trainer
+¦       ¦   ¦           __init__.py
+¦       ¦   ¦           
+¦       ¦   +---pandas_to_beam
+¦       ¦   ¦       pandas_to_beam.ipynb
+¦       ¦   ¦       
+¦       ¦   +---popdensity
+¦       ¦   ¦       convert_to_geo.py
+¦       ¦   ¦       convert_to_rect.py
+¦       ¦   ¦       
+¦       ¦   +---predictions_to_ml_engine
+¦       ¦   ¦       Taxifare+Example+Machine+Learning+Engine.ipynb
+¦       ¦   ¦       Taxifare+Example+Predictions+API.ipynb
+¦       ¦   ¦       
+¦       ¦   +---rl-on-gcp
+¦       ¦   ¦   +---cartpole_policy_gradients
+¦       ¦   ¦   ¦   +---rl_model_code
+¦       ¦   ¦   ¦       ¦   setup.py
+¦       ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦       +---trainer
+¦       ¦   ¦   ¦               model.py
+¦       ¦   ¦   ¦               task.py
+¦       ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦               
+¦       ¦   ¦   +---DQN_Breakout
+¦       ¦   ¦       ¦   RL_on_GCP.ipynb
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---rl_on_gcp
+¦       ¦   ¦           ¦   setup.py
+¦       ¦   ¦           ¦   
+¦       ¦   ¦           +---trainer
+¦       ¦   ¦                   buffer.py
+¦       ¦   ¦                   model.py
+¦       ¦   ¦                   stack_frame_env.py
+¦       ¦   ¦                   trainer.py
+¦       ¦   ¦                   utils.py
+¦       ¦   ¦                   __init__.py
+¦       ¦   ¦                   
+¦       ¦   +---serving_embed
+¦       ¦   ¦       serving_embed.ipynb
+¦       ¦   ¦       
+¦       ¦   +---sklearn
+¦       ¦   ¦   ¦   babyweight_skl.ipynb
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---babyweight
+¦       ¦   ¦       ¦   setup.py
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---trainer
+¦       ¦   ¦               model.py
+¦       ¦   ¦               task.py
+¦       ¦   ¦               __init__.py
+¦       ¦   ¦               
+¦       ¦   +---sme_academy
+¦       ¦   ¦   +---tfestimator
+¦       ¦   ¦   ¦       01_tf_estimator_deepdive.ipynb
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---tfx
+¦       ¦   ¦           00_install_requirements.ipynb
+¦       ¦   ¦           01_data_validation.ipynb
+¦       ¦   ¦           02_transform.ipynb
+¦       ¦   ¦           03_train.ipynb
+¦       ¦   ¦           04_model_evaluation.ipynb
+¦       ¦   ¦           
+¦       ¦   +---speeches
+¦       ¦   ¦       speeches.ipynb
+¦       ¦   ¦       
+¦       ¦   +---t2t
+¦       ¦   ¦       translate_ende.ipynb
+¦       ¦   ¦       
+¦       ¦   +---textclassification
+¦       ¦   ¦   ¦   txtcls.ipynb
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---txtcls1
+¦       ¦   ¦       +---trainer
+¦       ¦   ¦               model.py
+¦       ¦   ¦               task.py
+¦       ¦   ¦               __init__.py
+¦       ¦   ¦               
+¦       ¦   +---tf_dataflow_serving
+¦       ¦   ¦   ¦   experiment.py
+¦       ¦   ¦   ¦   run_pipeline.py
+¦       ¦   ¦   ¦   setup.py
+¦       ¦   ¦   ¦   simulate_stream.py
+¦       ¦   ¦   ¦   __init__.py
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---model
+¦       ¦   ¦   ¦       inference.py
+¦       ¦   ¦   ¦       __init__.py
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---pipelines
+¦       ¦   ¦   ¦       batch_process.py
+¦       ¦   ¦   ¦       stream_process.py
+¦       ¦   ¦   ¦       __init__.py
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---tests
+¦       ¦   ¦           inference_test.py
+¦       ¦   ¦           pubsub_pull_test.py
+¦       ¦   ¦           
+¦       ¦   +---timeseries
+¦       ¦   ¦   ¦   rnn_cloudmle.ipynb
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---simplernn
+¦       ¦   ¦       +---trainer
+¦       ¦   ¦               model.py
+¦       ¦   ¦               setup.py
+¦       ¦   ¦               task.py
+¦       ¦   ¦               __init__.py
+¦       ¦   ¦               
+¦       ¦   +---windmills
+¦       ¦           windmills.ipynb
+¦       ¦           
+¦       +---bootcamps
+¦       ¦   +---imagereco
+¦       ¦   ¦   ¦   fashion_cnn_batch_dropout_lab.ipynb
+¦       ¦   ¦   ¦   fashion_cnn_lab.ipynb
+¦       ¦   ¦   ¦   fashion_estimator_dnn.ipynb
+¦       ¦   ¦   ¦   fashion_models.ipynb
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---fashionmodel
+¦       ¦   ¦       ¦   setup.py
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---trainer
+¦       ¦   ¦               model.py
+¦       ¦   ¦               task.py
+¦       ¦   ¦               __init__.py
+¦       ¦   ¦               
+¦       ¦   +---sample_bootcamp
+¦       ¦       +---DM
+¦       ¦           +---dev-for-aspnet
+¦       ¦           ¦   +---labinfra
+¦       ¦           ¦       +---common
+¦       ¦           ¦               common.py
+¦       ¦           ¦               default.py
+¦       ¦           ¦               password.py
+¦       ¦           ¦               software_status.py
+¦       ¦           ¦               
+¦       ¦           +---ha-sql-server
+¦       ¦               +---common
+¦       ¦                       common.py
+¦       ¦                       default.py
+¦       ¦                       password.py
+¦       ¦                       software_status.py
+¦       ¦                       
+¦       +---courses
+¦       ¦   +---ai-agents-with-databases
+¦       ¦   ¦   +---notebooks
+¦       ¦   ¦       ¦   1_setup_and_explore_databases.ipynb
+¦       ¦   ¦       ¦   2_deploy_mcp_toolbox.ipynb
+¦       ¦   ¦       ¦   3_build_adk_agent.ipynb
+¦       ¦   ¦       ¦   
+¦       ¦   ¦       +---data_prep
+¦       ¦   ¦               DP1_alloydb_data_prep.ipynb
+¦       ¦   ¦               DP2_spanner_data_prep.ipynb
+¦       ¦   ¦               
+¦       ¦   +---ai-for-finance
+¦       ¦   ¦   +---practice
+¦       ¦   ¦   ¦       aapl_regression_scikit_learn.ipynb
+¦       ¦   ¦   ¦       arima_model.ipynb
+¦       ¦   ¦   ¦       freestyle.ipynb
+¦       ¦   ¦   ¦       intro_tf_data_keras_sequential.ipynb
+¦       ¦   ¦   ¦       kalman_filters.ipynb
+¦       ¦   ¦   ¦       momentum_using_hurst.ipynb
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---solution
+¦       ¦   ¦           aapl_regression_scikit_learn.ipynb
+¦       ¦   ¦           arima_model.ipynb
+¦       ¦   ¦           data_source_utils.py
+¦       ¦   ¦           intro_tf_data_keras_sequential_solution.ipynb
+¦       ¦   ¦           kalman_filters_solution.ipynb
+¦       ¦   ¦           momentum_backtest_losing_money.ipynb
+¦       ¦   ¦           momentum_backtest_making_money.ipynb
+¦       ¦   ¦           momentum_using_hurst_solution.ipynb
+¦       ¦   ¦           yahoo_data_source.py
+¦       ¦   ¦           
+¦       ¦   +---ai-for-time-series
+¦       ¦   ¦   +---notebooks
+¦       ¦   ¦           01-explore.ipynb
+¦       ¦   ¦           02-model.ipynb
+¦       ¦   ¦           03-cloud-training.ipynb
+¦       ¦   ¦           
+¦       ¦   +---ak8s
+¦       ¦   ¦   +---v1.0
+¦       ¦   ¦   ¦   +---16_Logging
+¦       ¦   ¦   ¦           query-custom-favicon-metric.py
+¦       ¦   ¦   ¦           
+¦       ¦   ¦   +---v1.1
+¦       ¦   ¦       +---Monitoring
+¦       ¦   ¦               query-custom-favicon-metric.py
+¦       ¦   ¦               
+¦       ¦   +---bdml_fundamentals
+¦       ¦   ¦   +---demos
+¦       ¦   ¦       +---earthquakevm
+¦       ¦   ¦               transform.py
+¦       ¦   ¦               
+¦       ¦   +---business
+¦       ¦   ¦   +---managingmlprojects
+¦       ¦   ¦       +---labs
+¦       ¦   ¦       ¦       bias_tfdv_facets.ipynb
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---solutions
+¦       ¦   ¦               bias_tfdv_facets.ipynb
+¦       ¦   ¦               
+¦       ¦   +---codeassist
+¦       ¦   ¦       calendar.py
+¦       ¦   ¦       main.py
+¦       ¦   ¦       
+¦       ¦   +---data-engineering
+¦       ¦   ¦   +---demos
+¦       ¦   ¦       +---bq_parquet_demo
+¦       ¦   ¦       ¦       bq_to_parquet.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---cloud_function_covid
+¦       ¦   ¦       ¦       main.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---composer_gcf_trigger
+¦       ¦   ¦       ¦   ¦   composertriggered.ipynb
+¦       ¦   ¦       ¦   ¦   simple_load_dag.py
+¦       ¦   ¦       ¦   ¦   __init__.py
+¦       ¦   ¦       ¦   ¦   
+¦       ¦   ¦       ¦   +---dataflow
+¦       ¦   ¦       ¦           process_delimited.py
+¦       ¦   ¦       ¦           __init__.py
+¦       ¦   ¦       ¦           
+¦       ¦   ¦       +---composer_ml_pipeline
+¦       ¦   ¦       ¦   ¦   chicago_taxi_dag.py
+¦       ¦   ¦       ¦   ¦   
+¦       ¦   ¦       ¦   +---chicago_taxifare
+¦       ¦   ¦       ¦       ¦   setup.py
+¦       ¦   ¦       ¦       ¦   
+¦       ¦   ¦       ¦       +---trainer
+¦       ¦   ¦       ¦               model.py
+¦       ¦   ¦       ¦               task.py
+¦       ¦   ¦       ¦               __init__.py
+¦       ¦   ¦       ¦               
+¦       ¦   ¦       +---tweet_nlp_beam_notebook
+¦       ¦   ¦       ¦       TweetPipeline.ipynb
+¦       ¦   ¦       ¦       tweets-gatherer.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---zzz_deprecated_sandiego_dataflow_sql
+¦       ¦   ¦           +---publish
+¦       ¦   ¦                   send_sensor_data.py
+¦       ¦   ¦                   
+¦       ¦   +---dataflow
+¦       ¦   ¦   +---demos
+¦       ¦   ¦       +---beam_notebooks
+¦       ¦   ¦       ¦       beam_notebooks_demo.ipynb
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---performance
+¦       ¦   ¦       ¦       pipeline.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---shuffle_service
+¦       ¦   ¦       ¦       shuffle_demo_pipeline.py
+¦       ¦   ¦       ¦       
+¦       ¦   ¦       +---triggers
+¦       ¦   ¦               trigger_demo_pipeline.py
+¦       ¦   ¦               
+¦       ¦   +---data_analysis
+¦       ¦   ¦   +---deepdive
+¦       ¦   ¦   ¦   +---bigtable-exercises
+¦       ¦   ¦   ¦   ¦   +---python
+¦       ¦   ¦   ¦   ¦           ex3.py
+¦       ¦   ¦   ¦   ¦           ex3_solution.py
+¦       ¦   ¦   ¦   ¦           ex4.py
+¦       ¦   ¦   ¦   ¦           main.py
+¦       ¦   ¦   ¦   ¦           
+¦       ¦   ¦   ¦   +---composer-exercises
+¦       ¦   ¦   ¦   ¦       bq_example.py
+¦       ¦   ¦   ¦   ¦       bq_example_solution.py
+¦       ¦   ¦   ¦   ¦       hello_world.py
+¦       ¦   ¦   ¦   ¦       hello_world_email.py
+¦       ¦   ¦   ¦   ¦       hello_world_email_bonus.py
+¦       ¦   ¦   ¦   ¦       hello_world_solution.py
+¦       ¦   ¦   ¦   ¦       subdag_example.py
+¦       ¦   ¦   ¦   ¦       subdag_example_solution.py
+¦       ¦   ¦   ¦   ¦       
+¦       ¦   ¦   ¦   +---pubsub-exercises
+¦       ¦   ¦   ¦       +---exercise0-prework
+¦       ¦   ¦   ¦           +---python
+¦       ¦   ¦   ¦               +---labs
+¦       ¦   ¦   ¦               ¦       action_publisher.py
+¦       ¦   ¦   ¦               ¦       action_subscriber.py
+¦       ¦   ¦   ¦               ¦       action_utils.py
+¦       ¦   ¦   ¦               ¦       entities_pb2.py
+¦       ¦   ¦   ¦               ¦       example.py
+¦       ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦               +---solution
+¦       ¦   ¦   ¦                       action_publisher.py
+¦       ¦   ¦   ¦                       action_subscriber.py
+¦       ¦   ¦   ¦                       action_utils.py
+¦       ¦   ¦   ¦                       entities_pb2.py
+¦       ¦   ¦   ¦                       example.py
+¦       ¦   ¦   ¦                       
+¦       ¦   ¦   +---lab2
+¦       ¦   ¦       +---python
+¦       ¦   ¦               grep.py
+¦       ¦   ¦               grepc.py
+¦       ¦   ¦               is_popular.py
+¦       ¦   ¦               JavaProjectsThatNeedHelp.py
+¦       ¦   ¦               JavaProjectsThatNeedHelp_PY2_Version.py
+¦       ¦   ¦               OLD_grepc.py
+¦       ¦   ¦               
+¦       ¦   +---design-process
+¦       ¦   ¦   +---deploying-apps-to-gcp
+¦       ¦   ¦           main.py
+¦       ¦   ¦           
+¦       ¦   +---dev-depl-windows
+¦       ¦   ¦   +---aspnet-core
+¦       ¦   ¦   ¦   +---labinfra
+¦       ¦   ¦   ¦       +---common
+¦       ¦   ¦   ¦               common.py
+¦       ¦   ¦   ¦               default.py
+¦       ¦   ¦   ¦               password.py
+¦       ¦   ¦   ¦               software_status.py
+¦       ¦   ¦   ¦               
+¦       ¦   ¦   +---dev-for-aspnet
+¦       ¦   ¦   ¦   +---labinfra
+¦       ¦   ¦   ¦       +---common
+¦       ¦   ¦   ¦               common.py
+¦       ¦   ¦   ¦               default.py
+¦       ¦   ¦   ¦               password.py
+¦       ¦   ¦   ¦               software_status.py
+¦       ¦   ¦   ¦               
+¦       ¦   ¦   +---ha-sql-server
+¦       ¦   ¦   ¦   +---common
+¦       ¦   ¦   ¦           common.py
+¦       ¦   ¦   ¦           default.py
+¦       ¦   ¦   ¦           password.py
+¦       ¦   ¦   ¦           software_status.py
+¦       ¦   ¦   ¦           
+¦       ¦   ¦   +---lb-aspnet
+¦       ¦   ¦       +---common
+¦       ¦   ¦               common.py
+¦       ¦   ¦               default.py
+¦       ¦   ¦               password.py
+¦       ¦   ¦               software_status.py
+¦       ¦   ¦               
+¦       ¦   +---developingapps
+¦       ¦   ¦   +---demos
+¦       ¦   ¦   ¦   +---dep_man
+¦       ¦   ¦   ¦   ¦   +---dep_man_py
+¦       ¦   ¦   ¦   ¦           vm_config.py
+¦       ¦   ¦   ¦   ¦           
+¦       ¦   ¦   ¦   +---gs2ds
+¦       ¦   ¦   ¦           gs2ds.py
+¦       ¦   ¦   ¦           
+¦       ¦   ¦   +---python
+¦       ¦   ¦   ¦   +---appengine
+¦       ¦   ¦   ¦   ¦   +---end
+¦       ¦   ¦   ¦   ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   
+¦       ¦   ¦   ¦   ¦   ¦   +---frontend
+¦       ¦   ¦   ¦   ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦       +---quiz
+¦       ¦   ¦   ¦   ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦   ¦           +---api
+¦       ¦   ¦   ¦   ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦   ¦           +---gcp
+¦       ¦   ¦   ¦   ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       languageapi.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       spanner.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       storage.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦   ¦           +---webapp
+¦       ¦   ¦   ¦   ¦   ¦                   questions.py
+¦       ¦   ¦   ¦   ¦   ¦                   routes.py
+¦       ¦   ¦   ¦   ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦                   
+¦       ¦   ¦   ¦   ¦   +---start
+¦       ¦   ¦   ¦   ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦       +---frontend
+¦       ¦   ¦   ¦   ¦           ¦   run_server.py
+¦       ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦           +---quiz
+¦       ¦   ¦   ¦   ¦               ¦   __init__.py
+¦       ¦   ¦   ¦   ¦               ¦   
+¦       ¦   ¦   ¦   ¦               +---api
+¦       ¦   ¦   ¦   ¦               ¦       api.py
+¦       ¦   ¦   ¦   ¦               ¦       routes.py
+¦       ¦   ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦   ¦               +---gcp
+¦       ¦   ¦   ¦   ¦               ¦       datastore.py
+¦       ¦   ¦   ¦   ¦               ¦       languageapi.py
+¦       ¦   ¦   ¦   ¦               ¦       pubsub.py
+¦       ¦   ¦   ¦   ¦               ¦       spanner.py
+¦       ¦   ¦   ¦   ¦               ¦       storage.py
+¦       ¦   ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦   ¦               +---webapp
+¦       ¦   ¦   ¦   ¦                       questions.py
+¦       ¦   ¦   ¦   ¦                       routes.py
+¦       ¦   ¦   ¦   ¦                       __init__.py
+¦       ¦   ¦   ¦   ¦                       
+¦       ¦   ¦   ¦   +---cloudstorage
+¦       ¦   ¦   ¦   ¦   +---end
+¦       ¦   ¦   ¦   ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   run_server.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   
+¦       ¦   ¦   ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦       +---api
+¦       ¦   ¦   ¦   ¦   ¦       ¦       api.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       routes.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦   ¦   ¦       ¦       datastore.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       storage.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦       +---webapp
+¦       ¦   ¦   ¦   ¦   ¦               questions.py
+¦       ¦   ¦   ¦   ¦   ¦               routes.py
+¦       ¦   ¦   ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦   ¦   ¦               
+¦       ¦   ¦   ¦   ¦   +---start
+¦       ¦   ¦   ¦   ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦       +---quiz
+¦       ¦   ¦   ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦           +---api
+¦       ¦   ¦   ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦           +---gcp
+¦       ¦   ¦   ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦   ¦           ¦       storage.py
+¦       ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦           +---webapp
+¦       ¦   ¦   ¦   ¦                   questions.py
+¦       ¦   ¦   ¦   ¦                   routes.py
+¦       ¦   ¦   ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦   ¦                   
+¦       ¦   ¦   ¦   +---datastore
+¦       ¦   ¦   ¦   ¦   +---bonus
+¦       ¦   ¦   ¦   ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   run_server.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   
+¦       ¦   ¦   ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦       +---api
+¦       ¦   ¦   ¦   ¦   ¦       ¦       api.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       routes.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦   ¦   ¦       ¦       datastore.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦       +---webapp
+¦       ¦   ¦   ¦   ¦   ¦               questions.py
+¦       ¦   ¦   ¦   ¦   ¦               routes.py
+¦       ¦   ¦   ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦   ¦   ¦               
+¦       ¦   ¦   ¦   ¦   +---end
+¦       ¦   ¦   ¦   ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   run_server.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   
+¦       ¦   ¦   ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦       +---api
+¦       ¦   ¦   ¦   ¦   ¦       ¦       api.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       routes.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦   ¦   ¦       ¦       datastore.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦       +---webapp
+¦       ¦   ¦   ¦   ¦   ¦               questions.py
+¦       ¦   ¦   ¦   ¦   ¦               routes.py
+¦       ¦   ¦   ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦   ¦   ¦               
+¦       ¦   ¦   ¦   ¦   +---start
+¦       ¦   ¦   ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦       +---quiz
+¦       ¦   ¦   ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦           +---api
+¦       ¦   ¦   ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦           +---gcp
+¦       ¦   ¦   ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦           +---webapp
+¦       ¦   ¦   ¦   ¦                   questions.py
+¦       ¦   ¦   ¦   ¦                   routes.py
+¦       ¦   ¦   ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦   ¦                   
+¦       ¦   ¦   ¦   +---devenv
+¦       ¦   ¦   ¦   ¦       list-gce-instances.py
+¦       ¦   ¦   ¦   ¦       server.py
+¦       ¦   ¦   ¦   ¦       
+¦       ¦   ¦   ¦   +---firebase
+¦       ¦   ¦   ¦   ¦   +---end
+¦       ¦   ¦   ¦   ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   run_server.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   
+¦       ¦   ¦   ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦       +---api
+¦       ¦   ¦   ¦   ¦   ¦       ¦       api.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       routes.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦   ¦   ¦       ¦       datastore.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       storage.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦       +---webapp
+¦       ¦   ¦   ¦   ¦   ¦               questions.py
+¦       ¦   ¦   ¦   ¦   ¦               routes.py
+¦       ¦   ¦   ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦   ¦   ¦               
+¦       ¦   ¦   ¦   ¦   +---start
+¦       ¦   ¦   ¦   ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦       +---quiz
+¦       ¦   ¦   ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦           +---api
+¦       ¦   ¦   ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦           +---gcp
+¦       ¦   ¦   ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦   ¦           ¦       storage.py
+¦       ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦           +---webapp
+¦       ¦   ¦   ¦   ¦                   questions.py
+¦       ¦   ¦   ¦   ¦                   routes.py
+¦       ¦   ¦   ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦   ¦                   
+¦       ¦   ¦   ¦   +---kubernetesengine
+¦       ¦   ¦   ¦   ¦   +---bonus
+¦       ¦   ¦   ¦   ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   
+¦       ¦   ¦   ¦   ¦   ¦   +---answer_backend
+¦       ¦   ¦   ¦   ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦   ¦       +---console
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       worker.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦   ¦   ¦   ¦               pubsub.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               spanner.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               
+¦       ¦   ¦   ¦   ¦   ¦   +---backend
+¦       ¦   ¦   ¦   ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦   ¦       +---console
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       worker.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦   ¦   ¦   ¦               languageapi.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               pubsub.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               spanner.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               
+¦       ¦   ¦   ¦   ¦   ¦   +---frontend
+¦       ¦   ¦   ¦   ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦       +---quiz
+¦       ¦   ¦   ¦   ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦   ¦           +---api
+¦       ¦   ¦   ¦   ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦   ¦           +---gcp
+¦       ¦   ¦   ¦   ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       languageapi.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       spanner.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       storage.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦   ¦           +---webapp
+¦       ¦   ¦   ¦   ¦   ¦                   questions.py
+¦       ¦   ¦   ¦   ¦   ¦                   routes.py
+¦       ¦   ¦   ¦   ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦                   
+¦       ¦   ¦   ¦   ¦   +---end
+¦       ¦   ¦   ¦   ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   
+¦       ¦   ¦   ¦   ¦   ¦   +---backend
+¦       ¦   ¦   ¦   ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦   ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦   ¦   
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦   +---console
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦   ¦       worker.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦   ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦   ¦       
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦   +---gcp
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦           languageapi.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦           pubsub.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦           spanner.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦           __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦   ¦           
+¦       ¦   ¦   ¦   ¦   ¦   ¦   +---start
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦   ¦       +---backend
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦   +---quiz
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       +---console
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       ¦       worker.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       ¦       
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦       +---gcp
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦               languageapi.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦               pubsub.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦               spanner.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦               __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦       ¦               
+¦       ¦   ¦   ¦   ¦   ¦   ¦       +---frontend
+¦       ¦   ¦   ¦   ¦   ¦   ¦           ¦   run_server.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦   ¦   ¦           +---quiz
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦   
+¦       ¦   ¦   ¦   ¦   ¦   ¦               +---api
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       api.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       routes.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦   ¦   ¦   ¦               +---gcp
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       datastore.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       languageapi.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       pubsub.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       spanner.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       storage.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦   ¦   ¦   ¦               +---webapp
+¦       ¦   ¦   ¦   ¦   ¦   ¦                       questions.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦                       routes.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦                       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦   ¦                       
+¦       ¦   ¦   ¦   ¦   ¦   +---frontend
+¦       ¦   ¦   ¦   ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦   ¦       +---quiz
+¦       ¦   ¦   ¦   ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦   ¦           +---api
+¦       ¦   ¦   ¦   ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦   ¦           +---gcp
+¦       ¦   ¦   ¦   ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       languageapi.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       spanner.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       storage.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦   ¦   ¦           ¦       
+¦       ¦   ¦   ¦   ¦   ¦           +---webapp
+¦       ¦   ¦   ¦   ¦   ¦                   questions.py
+¦       ¦   ¦   ¦   ¦   ¦                   routes.py
+¦       ¦   ¦   ¦   ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦   ¦   ¦                   
+¦       ¦   ¦   ¦   ¦   +---start
+¦       ¦   ¦   ¦   ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦   ¦       +---backend
+¦       ¦   ¦   ¦   ¦       ¦   +---quiz
+¦       ¦   ¦   ¦   ¦       ¦       ¦   __init__.py
+¦       ¦   ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦   ¦       ¦       +---console
+¦       ¦   ¦   ¦   ¦       ¦       ¦       worker.py
+¦       ¦   ¦   ¦   ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦   ¦       ¦       ¦       
+¦       ¦   ¦   ¦   ¦       ¦       +---gcp
+¦       ¦   ¦   ¦   ¦       ¦               languageapi.py
+¦       ¦   ¦   ¦   ¦       ¦               pubsub.py
+¦       ¦   ¦   ¦   ¦       ¦               spanner.py
+¦       ¦   ¦   ¦   ¦       ¦               __init__.py
+¦       ¦   ¦   ¦   ¦       ¦               
+¦       ¦   ¦   ¦   ¦       +---frontend
+¦       ¦   ¦   ¦   ¦           ¦   run_server.py
+¦       ¦   ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦   ¦           +---quiz
+¦       ¦   ¦   ¦   ¦               ¦   __init__.py
+¦       ¦   ¦   ¦   ¦               ¦   
+¦       ¦   ¦   ¦   ¦               +---api
+¦       ¦   ¦   ¦   ¦               ¦       api.py
+¦       ¦   ¦   ¦   ¦               ¦       routes.py
+¦       ¦   ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦   ¦               +---gcp
+¦       ¦   ¦   ¦   ¦               ¦       datastore.py
+¦       ¦   ¦   ¦   ¦               ¦       languageapi.py
+¦       ¦   ¦   ¦   ¦               ¦       pubsub.py
+¦       ¦   ¦   ¦   ¦               ¦       spanner.py
+¦       ¦   ¦   ¦   ¦               ¦       storage.py
+¦       ¦   ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦   ¦               +---webapp
+¦       ¦   ¦   ¦   ¦                       questions.py
+¦       ¦   ¦   ¦   ¦                       routes.py
+¦       ¦   ¦   ¦   ¦                       __init__.py
+¦       ¦   ¦   ¦   ¦                       
+¦       ¦   ¦   ¦   +---pubsub-languageapi-spanner
+¦       ¦   ¦   ¦       +---bonus
+¦       ¦   ¦   ¦       ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦   
+¦       ¦   ¦   ¦       ¦   +---quiz
+¦       ¦   ¦   ¦       ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦       ¦       +---api
+¦       ¦   ¦   ¦       ¦       ¦       api.py
+¦       ¦   ¦   ¦       ¦       ¦       routes.py
+¦       ¦   ¦   ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦       ¦       
+¦       ¦   ¦   ¦       ¦       +---console
+¦       ¦   ¦   ¦       ¦       ¦       worker.py
+¦       ¦   ¦   ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦       ¦       
+¦       ¦   ¦   ¦       ¦       +---gcp
+¦       ¦   ¦   ¦       ¦       ¦       datastore.py
+¦       ¦   ¦   ¦       ¦       ¦       languageapi.py
+¦       ¦   ¦   ¦       ¦       ¦       pubsub.py
+¦       ¦   ¦   ¦       ¦       ¦       spanner.py
+¦       ¦   ¦   ¦       ¦       ¦       storage.py
+¦       ¦   ¦   ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦       ¦       
+¦       ¦   ¦   ¦       ¦       +---webapp
+¦       ¦   ¦   ¦       ¦               questions.py
+¦       ¦   ¦   ¦       ¦               routes.py
+¦       ¦   ¦   ¦       ¦               __init__.py
+¦       ¦   ¦   ¦       ¦               
+¦       ¦   ¦   ¦       +---end
+¦       ¦   ¦   ¦       ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦   
+¦       ¦   ¦   ¦       ¦   +---quiz
+¦       ¦   ¦   ¦       ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦       ¦       +---api
+¦       ¦   ¦   ¦       ¦       ¦       api.py
+¦       ¦   ¦   ¦       ¦       ¦       routes.py
+¦       ¦   ¦   ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦       ¦       
+¦       ¦   ¦   ¦       ¦       +---console
+¦       ¦   ¦   ¦       ¦       ¦       worker.py
+¦       ¦   ¦   ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦       ¦       
+¦       ¦   ¦   ¦       ¦       +---gcp
+¦       ¦   ¦   ¦       ¦       ¦       datastore.py
+¦       ¦   ¦   ¦       ¦       ¦       languageapi.py
+¦       ¦   ¦   ¦       ¦       ¦       pubsub.py
+¦       ¦   ¦   ¦       ¦       ¦       spanner.py
+¦       ¦   ¦   ¦       ¦       ¦       storage.py
+¦       ¦   ¦   ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦       ¦       
+¦       ¦   ¦   ¦       ¦       +---webapp
+¦       ¦   ¦   ¦       ¦               questions.py
+¦       ¦   ¦   ¦       ¦               routes.py
+¦       ¦   ¦   ¦       ¦               __init__.py
+¦       ¦   ¦   ¦       ¦               
+¦       ¦   ¦   ¦       +---start
+¦       ¦   ¦   ¦           ¦   add_entities.py
+¦       ¦   ¦   ¦           ¦   run_server.py
+¦       ¦   ¦   ¦           ¦   
+¦       ¦   ¦   ¦           +---quiz
+¦       ¦   ¦   ¦               ¦   __init__.py
+¦       ¦   ¦   ¦               ¦   
+¦       ¦   ¦   ¦               +---api
+¦       ¦   ¦   ¦               ¦       api.py
+¦       ¦   ¦   ¦               ¦       routes.py
+¦       ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦               +---console
+¦       ¦   ¦   ¦               ¦       worker.py
+¦       ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦               +---gcp
+¦       ¦   ¦   ¦               ¦       datastore.py
+¦       ¦   ¦   ¦               ¦       languageapi.py
+¦       ¦   ¦   ¦               ¦       pubsub.py
+¦       ¦   ¦   ¦               ¦       spanner.py
+¦       ¦   ¦   ¦               ¦       storage.py
+¦       ¦   ¦   ¦               ¦       __init__.py
+¦       ¦   ¦   ¦               ¦       
+¦       ¦   ¦   ¦               +---webapp
+¦       ¦   ¦   ¦                       questions.py
+¦       ¦   ¦   ¦                       routes.py
+¦       ¦   ¦   ¦                       __init__.py
+¦       ¦   ¦   ¦                       
+¦       ¦   ¦   +---v1.2
+¦       ¦   ¦   ¦   +---demos
+¦       ¦   ¦   ¦   ¦   +---dep_man
+¦       ¦   ¦   ¦   ¦   ¦   +---dep_man_py
+¦       ¦   ¦   ¦   ¦   ¦           vm_config.py
+¦       ¦   ¦   ¦   ¦   ¦           
+¦       ¦   ¦   ¦   ¦   +---gs2ds
+¦       ¦   ¦   ¦   ¦           gs2ds.py
+¦       ¦   ¦   ¦   ¦           
+¦       ¦   ¦   ¦   +---python
+¦       ¦   ¦   ¦       +---appengine
+¦       ¦   ¦   ¦       ¦   +---end
+¦       ¦   ¦   ¦       ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   
+¦       ¦   ¦   ¦       ¦   ¦   +---frontend
+¦       ¦   ¦   ¦       ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦       +---quiz
+¦       ¦   ¦   ¦       ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦   
+¦       ¦   ¦   ¦       ¦   ¦           +---api
+¦       ¦   ¦   ¦       ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       
+¦       ¦   ¦   ¦       ¦   ¦           +---gcp
+¦       ¦   ¦   ¦       ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       languageapi.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       spanner.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       storage.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       
+¦       ¦   ¦   ¦       ¦   ¦           +---webapp
+¦       ¦   ¦   ¦       ¦   ¦                   questions.py
+¦       ¦   ¦   ¦       ¦   ¦                   routes.py
+¦       ¦   ¦   ¦       ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦                   
+¦       ¦   ¦   ¦       ¦   +---start
+¦       ¦   ¦   ¦       ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦       ¦       +---frontend
+¦       ¦   ¦   ¦       ¦           ¦   run_server.py
+¦       ¦   ¦   ¦       ¦           ¦   
+¦       ¦   ¦   ¦       ¦           +---quiz
+¦       ¦   ¦   ¦       ¦               ¦   __init__.py
+¦       ¦   ¦   ¦       ¦               ¦   
+¦       ¦   ¦   ¦       ¦               +---api
+¦       ¦   ¦   ¦       ¦               ¦       api.py
+¦       ¦   ¦   ¦       ¦               ¦       routes.py
+¦       ¦   ¦   ¦       ¦               ¦       __init__.py
+¦       ¦   ¦   ¦       ¦               ¦       
+¦       ¦   ¦   ¦       ¦               +---gcp
+¦       ¦   ¦   ¦       ¦               ¦       datastore.py
+¦       ¦   ¦   ¦       ¦               ¦       languageapi.py
+¦       ¦   ¦   ¦       ¦               ¦       pubsub.py
+¦       ¦   ¦   ¦       ¦               ¦       spanner.py
+¦       ¦   ¦   ¦       ¦               ¦       storage.py
+¦       ¦   ¦   ¦       ¦               ¦       __init__.py
+¦       ¦   ¦   ¦       ¦               ¦       
+¦       ¦   ¦   ¦       ¦               +---webapp
+¦       ¦   ¦   ¦       ¦                       questions.py
+¦       ¦   ¦   ¦       ¦                       routes.py
+¦       ¦   ¦   ¦       ¦                       __init__.py
+¦       ¦   ¦   ¦       ¦                       
+¦       ¦   ¦   ¦       +---cloudstorage
+¦       ¦   ¦   ¦       ¦   +---end
+¦       ¦   ¦   ¦       ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   
+¦       ¦   ¦   ¦       ¦   ¦   +---quiz
+¦       ¦   ¦   ¦       ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦       +---api
+¦       ¦   ¦   ¦       ¦   ¦       ¦       api.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       routes.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦       +---gcp
+¦       ¦   ¦   ¦       ¦   ¦       ¦       datastore.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       storage.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦       +---webapp
+¦       ¦   ¦   ¦       ¦   ¦               questions.py
+¦       ¦   ¦   ¦       ¦   ¦               routes.py
+¦       ¦   ¦   ¦       ¦   ¦               __init__.py
+¦       ¦   ¦   ¦       ¦   ¦               
+¦       ¦   ¦   ¦       ¦   +---start
+¦       ¦   ¦   ¦       ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦       ¦   run_server.py
+¦       ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦       ¦       +---quiz
+¦       ¦   ¦   ¦       ¦           ¦   __init__.py
+¦       ¦   ¦   ¦       ¦           ¦   
+¦       ¦   ¦   ¦       ¦           +---api
+¦       ¦   ¦   ¦       ¦           ¦       api.py
+¦       ¦   ¦   ¦       ¦           ¦       routes.py
+¦       ¦   ¦   ¦       ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦           ¦       
+¦       ¦   ¦   ¦       ¦           +---gcp
+¦       ¦   ¦   ¦       ¦           ¦       datastore.py
+¦       ¦   ¦   ¦       ¦           ¦       storage.py
+¦       ¦   ¦   ¦       ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦           ¦       
+¦       ¦   ¦   ¦       ¦           +---webapp
+¦       ¦   ¦   ¦       ¦                   questions.py
+¦       ¦   ¦   ¦       ¦                   routes.py
+¦       ¦   ¦   ¦       ¦                   __init__.py
+¦       ¦   ¦   ¦       ¦                   
+¦       ¦   ¦   ¦       +---datastore
+¦       ¦   ¦   ¦       ¦   +---bonus
+¦       ¦   ¦   ¦       ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   
+¦       ¦   ¦   ¦       ¦   ¦   +---quiz
+¦       ¦   ¦   ¦       ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦       +---api
+¦       ¦   ¦   ¦       ¦   ¦       ¦       api.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       routes.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦       +---gcp
+¦       ¦   ¦   ¦       ¦   ¦       ¦       datastore.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦       +---webapp
+¦       ¦   ¦   ¦       ¦   ¦               questions.py
+¦       ¦   ¦   ¦       ¦   ¦               routes.py
+¦       ¦   ¦   ¦       ¦   ¦               __init__.py
+¦       ¦   ¦   ¦       ¦   ¦               
+¦       ¦   ¦   ¦       ¦   +---end
+¦       ¦   ¦   ¦       ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   
+¦       ¦   ¦   ¦       ¦   ¦   +---quiz
+¦       ¦   ¦   ¦       ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦       +---api
+¦       ¦   ¦   ¦       ¦   ¦       ¦       api.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       routes.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦       +---gcp
+¦       ¦   ¦   ¦       ¦   ¦       ¦       datastore.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦       +---webapp
+¦       ¦   ¦   ¦       ¦   ¦               questions.py
+¦       ¦   ¦   ¦       ¦   ¦               routes.py
+¦       ¦   ¦   ¦       ¦   ¦               __init__.py
+¦       ¦   ¦   ¦       ¦   ¦               
+¦       ¦   ¦   ¦       ¦   +---start
+¦       ¦   ¦   ¦       ¦       ¦   run_server.py
+¦       ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦       ¦       +---quiz
+¦       ¦   ¦   ¦       ¦           ¦   __init__.py
+¦       ¦   ¦   ¦       ¦           ¦   
+¦       ¦   ¦   ¦       ¦           +---api
+¦       ¦   ¦   ¦       ¦           ¦       api.py
+¦       ¦   ¦   ¦       ¦           ¦       routes.py
+¦       ¦   ¦   ¦       ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦           ¦       
+¦       ¦   ¦   ¦       ¦           +---gcp
+¦       ¦   ¦   ¦       ¦           ¦       datastore.py
+¦       ¦   ¦   ¦       ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦           ¦       
+¦       ¦   ¦   ¦       ¦           +---webapp
+¦       ¦   ¦   ¦       ¦                   questions.py
+¦       ¦   ¦   ¦       ¦                   routes.py
+¦       ¦   ¦   ¦       ¦                   __init__.py
+¦       ¦   ¦   ¦       ¦                   
+¦       ¦   ¦   ¦       +---devenv
+¦       ¦   ¦   ¦       ¦       list-gce-instances.py
+¦       ¦   ¦   ¦       ¦       server.py
+¦       ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦       +---firebase
+¦       ¦   ¦   ¦       ¦   +---end
+¦       ¦   ¦   ¦       ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   
+¦       ¦   ¦   ¦       ¦   ¦   +---quiz
+¦       ¦   ¦   ¦       ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦       +---api
+¦       ¦   ¦   ¦       ¦   ¦       ¦       api.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       routes.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦       +---gcp
+¦       ¦   ¦   ¦       ¦   ¦       ¦       datastore.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       storage.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦       +---webapp
+¦       ¦   ¦   ¦       ¦   ¦               questions.py
+¦       ¦   ¦   ¦       ¦   ¦               routes.py
+¦       ¦   ¦   ¦       ¦   ¦               __init__.py
+¦       ¦   ¦   ¦       ¦   ¦               
+¦       ¦   ¦   ¦       ¦   +---start
+¦       ¦   ¦   ¦       ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦       ¦   run_server.py
+¦       ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦       ¦       +---quiz
+¦       ¦   ¦   ¦       ¦           ¦   __init__.py
+¦       ¦   ¦   ¦       ¦           ¦   
+¦       ¦   ¦   ¦       ¦           +---api
+¦       ¦   ¦   ¦       ¦           ¦       api.py
+¦       ¦   ¦   ¦       ¦           ¦       routes.py
+¦       ¦   ¦   ¦       ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦           ¦       
+¦       ¦   ¦   ¦       ¦           +---gcp
+¦       ¦   ¦   ¦       ¦           ¦       datastore.py
+¦       ¦   ¦   ¦       ¦           ¦       storage.py
+¦       ¦   ¦   ¦       ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦           ¦       
+¦       ¦   ¦   ¦       ¦           +---webapp
+¦       ¦   ¦   ¦       ¦                   questions.py
+¦       ¦   ¦   ¦       ¦                   routes.py
+¦       ¦   ¦   ¦       ¦                   __init__.py
+¦       ¦   ¦   ¦       ¦                   
+¦       ¦   ¦   ¦       +---kubernetesengine
+¦       ¦   ¦   ¦       ¦   +---bonus
+¦       ¦   ¦   ¦       ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   
+¦       ¦   ¦   ¦       ¦   ¦   +---answer_backend
+¦       ¦   ¦   ¦       ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦   ¦       +---console
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       worker.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦       ¦   ¦   ¦               pubsub.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               spanner.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               
+¦       ¦   ¦   ¦       ¦   ¦   +---backend
+¦       ¦   ¦   ¦       ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦   ¦       +---console
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       worker.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦       ¦   ¦   ¦               languageapi.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               pubsub.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               spanner.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               
+¦       ¦   ¦   ¦       ¦   ¦   +---frontend
+¦       ¦   ¦   ¦       ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦       +---quiz
+¦       ¦   ¦   ¦       ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦   
+¦       ¦   ¦   ¦       ¦   ¦           +---api
+¦       ¦   ¦   ¦       ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       
+¦       ¦   ¦   ¦       ¦   ¦           +---gcp
+¦       ¦   ¦   ¦       ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       languageapi.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       spanner.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       storage.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       
+¦       ¦   ¦   ¦       ¦   ¦           +---webapp
+¦       ¦   ¦   ¦       ¦   ¦                   questions.py
+¦       ¦   ¦   ¦       ¦   ¦                   routes.py
+¦       ¦   ¦   ¦       ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦                   
+¦       ¦   ¦   ¦       ¦   +---end
+¦       ¦   ¦   ¦       ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦   
+¦       ¦   ¦   ¦       ¦   ¦   +---backend
+¦       ¦   ¦   ¦       ¦   ¦   ¦   +---quiz
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦   ¦       +---console
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       worker.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦       ¦       
+¦       ¦   ¦   ¦       ¦   ¦   ¦       +---gcp
+¦       ¦   ¦   ¦       ¦   ¦   ¦               languageapi.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               pubsub.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               spanner.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               __init__.py
+¦       ¦   ¦   ¦       ¦   ¦   ¦               
+¦       ¦   ¦   ¦       ¦   ¦   +---frontend
+¦       ¦   ¦   ¦       ¦   ¦       ¦   run_server.py
+¦       ¦   ¦   ¦       ¦   ¦       ¦   
+¦       ¦   ¦   ¦       ¦   ¦       +---quiz
+¦       ¦   ¦   ¦       ¦   ¦           ¦   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦   
+¦       ¦   ¦   ¦       ¦   ¦           +---api
+¦       ¦   ¦   ¦       ¦   ¦           ¦       api.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       routes.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       
+¦       ¦   ¦   ¦       ¦   ¦           +---gcp
+¦       ¦   ¦   ¦       ¦   ¦           ¦       datastore.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       storage.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       __init__.py
+¦       ¦   ¦   ¦       ¦   ¦           ¦       
+¦       ¦   ¦   ¦       ¦   ¦           +---webapp
+¦       ¦   ¦   ¦       ¦   ¦                   questions.py
+¦       ¦   ¦   ¦       ¦   ¦                   routes.py
+¦       ¦   ¦   ¦       ¦   ¦                   __init__.py
+¦       ¦   ¦   ¦       ¦   ¦                   
+¦       ¦   ¦   ¦       ¦   +---start
+¦       ¦   ¦   ¦       ¦       ¦   add_entities.py
+¦       ¦   ¦   ¦       ¦       ¦   
+¦       ¦   ¦   ¦       ¦       +---backend
+¦       ¦   ¦   ¦       ¦       ¦   +---quiz
+¦       ¦   ¦   ¦       ¦       ¦       ¦   __init__.py
+¦       ¦   ¦   ¦       ¦       ¦       ¦   
+¦       ¦   ¦   ¦       ¦       ¦       +---console
+¦       ¦   ¦   ¦       ¦       ¦       ¦       worker.py
+¦       ¦   ¦   ¦       ¦       ¦       ¦       __init__.py
+¦       ¦   ¦   ¦       ¦       ¦       ¦       
+¦       ¦   ¦   ¦       ¦       ¦       +---gcp
+¦       ¦   ¦   ¦       ¦       ¦               languageapi.py
+¦       ¦   ¦   ¦       ¦       ¦               pubsub.py
+¦       ¦   ¦   ¦       ¦       ¦               spanner.py
+¦       ¦   ¦   ¦       ¦       ¦               __init__.py
+¦       ¦   ¦   ¦       ¦       ¦               
+¦       ¦   ¦   ¦       ¦       +---frontend
+¦       ¦   ¦   ¦       ¦           ¦   run_server.py
+¦       ¦   ¦   ¦       ¦           ¦   
+¦       ¦   ¦   ¦       ¦           +---quiz
+¦       ¦   ¦   ¦       ¦               ¦   __init__.py
+¦       ¦   ¦   ¦       ¦               ¦   
+¦       ¦   ¦   ¦       ¦               +---api
+¦       ¦   ¦   ¦       ¦               ¦       api.py
+¦       ¦   ¦   ¦       ¦               ¦       routes.py
+¦       ¦   ¦   ¦       ¦               ¦       __init__.py
+¦       ¦   ¦   ¦       ¦               ¦       
+¦       ¦   ¦   ¦       ¦               +---gcp
+¦       ¦   ¦   ¦       ¦               ¦       datastore.py
+¦       ¦   ¦   ¦       ¦               ¦       pubsub.py
+¦       ¦   ¦   ¦       ¦               ¦       storage.py
+¦       ¦   ¦   ¦       ¦               ¦       __init__.py
+¦       ¦   ¦   ¦       ¦               ¦       
+¦       ¦   ¦   ¦       ¦               +---webapp
+¦       ¦   ¦   ¦       ¦                       questions.py
+¦       ¦   ¦   ¦       ¦                       routes.py
+¦       ¦   ¦   ¦       ¦                       __init__.py
+¦       ¦   ¦   ¦       ¦                       
+¦       ¦   ¦   ¦       +---pubsub-languageapi-spanner
+¦       ¦   ¦   ¦           +---bonus
+¦       ¦   ¦   ¦           ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦           ¦   ¦   run_server.py
+¦       ¦   ¦   ¦           ¦   ¦   
+¦       ¦   ¦   ¦           ¦   +---quiz
+¦       ¦   ¦   ¦           ¦       ¦   __init__.py
+¦       ¦   ¦   ¦           ¦       ¦   
+¦       ¦   ¦   ¦           ¦       +---api
+¦       ¦   ¦   ¦           ¦       ¦       api.py
+¦       ¦   ¦   ¦           ¦       ¦       routes.py
+¦       ¦   ¦   ¦           ¦       ¦       __init__.py
+¦       ¦   ¦   ¦           ¦       ¦       
+¦       ¦   ¦   ¦           ¦       +---console
+¦       ¦   ¦   ¦           ¦       ¦       worker.py
+¦       ¦   ¦   ¦           ¦       ¦       __init__.py
+¦       ¦   ¦   ¦           ¦       ¦       
+¦       ¦   ¦   ¦           ¦       +---gcp
+¦       ¦   ¦   ¦           ¦       ¦       datastore.py
+¦       ¦   ¦   ¦           ¦       ¦       languageapi.py
+¦       ¦   ¦   ¦           ¦       ¦       pubsub.py
+¦       ¦   ¦   ¦           ¦       ¦       spanner.py
+¦       ¦   ¦   ¦           ¦       ¦       storage.py
+¦       ¦   ¦   ¦           ¦       ¦       __init__.py
+¦       ¦   ¦   ¦           ¦       ¦       
+¦       ¦   ¦   ¦           ¦       +---webapp
+¦       ¦   ¦   ¦           ¦               questions.py
+¦       ¦   ¦   ¦           ¦               routes.py
+¦       ¦   ¦   ¦           ¦               __init__.py
+¦       ¦   ¦   ¦           ¦               
+¦       ¦   ¦   ¦           +---end
+¦       ¦   ¦   ¦           ¦   ¦   add_entities.py
+¦       ¦   ¦   ¦           ¦   ¦   run_server.py
+¦       ¦   ¦   ¦           ¦   ¦   
+¦       ¦   ¦   ¦           ¦   +---quiz
+¦       ¦   ¦   ¦           ¦       ¦   __init__.py
+¦       ¦   ¦   ¦           ¦       ¦   
+¦       ¦   ¦   ¦           ¦       +---api
+¦       ¦   ¦   ¦           ¦       ¦       api.py
+¦       ¦   ¦   ¦           ¦       ¦       routes.py
+¦       ¦   ¦   ¦           ¦       ¦       __init__.py
+¦       ¦   ¦   ¦           ¦       ¦       
+¦       ¦   ¦   ¦           ¦       +---console
+¦       ¦   ¦   ¦           ¦       ¦       worker.py
+¦       ¦   ¦   ¦           ¦       ¦       __init__.py
+¦       ¦   ¦   ¦           ¦       ¦       
+¦       ¦   ¦   ¦           ¦       +---gcp
+¦       ¦   ¦   ¦           ¦       ¦       datastore.py
+¦       ¦   ¦   ¦           ¦       ¦       languageapi.py
+¦       ¦   ¦   ¦           ¦       ¦       pubsub.py
+¦       ¦   ¦   ¦           ¦       ¦       spanner.py
+¦       ¦   ¦   ¦           ¦       ¦       storage.py
+¦       ¦   ¦   ¦           ¦       ¦       __init__.py
+¦       ¦   ¦   ¦           ¦       ¦       
+¦       ¦   ¦   ¦           ¦       +---webapp
+¦       ¦   ¦   ¦           ¦               questions.py
+¦       ¦   ¦   ¦           ¦               routes.py
+¦       ¦   ¦   ¦           ¦               __init__.py
+¦       ¦   ¦   ¦           ¦               
+¦       ¦   ¦   ¦           +---start
+¦       ¦   ¦   ¦               ¦   add_entities.py
+¦       ¦   ¦   ¦               ¦   run_server.py
+¦       ¦   ¦   ¦               ¦   
+¦       ¦   ¦   ¦               +---quiz
+¦       ¦   ¦   ¦                   ¦   __init__.py
+¦       ¦   ¦   ¦                   ¦   
+¦       ¦   ¦   ¦                   +---api
+¦       ¦   ¦   ¦                   ¦       api.py
+¦       ¦   ¦   ¦                   ¦       routes.py
+¦       ¦   ¦   ¦                   ¦       __init__.py
+¦       ¦   ¦   ¦                   ¦       
+¦       ¦   ¦   ¦                   +---console
+¦       ¦   ¦   ¦                   ¦       worker.py
+¦       ¦   ¦   ¦                   ¦       __init__.py
+¦       ¦   ¦   ¦                   ¦       
+¦       ¦   ¦   ¦                   +---gcp
+¦       ¦   ¦   ¦                   ¦       datastore.py
+¦       ¦   ¦   ¦                   ¦       languageapi.py
+¦       ¦   ¦   ¦                   ¦       pubsub.py
+¦       ¦   ¦   ¦                   ¦       spanner.py
+¦       ¦   ¦   ¦                   ¦       storage.py
+¦       ¦   ¦   ¦                   ¦       __init__.py
+¦       ¦   ¦   ¦                   ¦       
+¦       ¦   ¦   ¦                   +---webapp
+¦       ¦   ¦   ¦                           questions.py
+¦       ¦   ¦   ¦                           routes.py
+¦       ¦   ¦   ¦                           __init__.py
+¦       ¦   ¦   ¦                           
+¦       ¦   ¦   +---v1.3
+¦       ¦   ¦       +---python
+¦       ¦   ¦           +---appengine
+¦       ¦   ¦           ¦   +---end
+¦       ¦   ¦           ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦           ¦   ¦   ¦   
+¦       ¦   ¦           ¦   ¦   +---frontend
+¦       ¦   ¦           ¦   ¦       ¦   run_server.py
+¦       ¦   ¦           ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦       +---quiz
+¦       ¦   ¦           ¦   ¦           ¦   __init__.py
+¦       ¦   ¦           ¦   ¦           ¦   
+¦       ¦   ¦           ¦   ¦           +---api
+¦       ¦   ¦           ¦   ¦           ¦       api.py
+¦       ¦   ¦           ¦   ¦           ¦       routes.py
+¦       ¦   ¦           ¦   ¦           ¦       __init__.py
+¦       ¦   ¦           ¦   ¦           ¦       
+¦       ¦   ¦           ¦   ¦           +---gcp
+¦       ¦   ¦           ¦   ¦           ¦       datastore.py
+¦       ¦   ¦           ¦   ¦           ¦       languageapi.py
+¦       ¦   ¦           ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦           ¦   ¦           ¦       spanner.py
+¦       ¦   ¦           ¦   ¦           ¦       storage.py
+¦       ¦   ¦           ¦   ¦           ¦       __init__.py
+¦       ¦   ¦           ¦   ¦           ¦       
+¦       ¦   ¦           ¦   ¦           +---webapp
+¦       ¦   ¦           ¦   ¦                   questions.py
+¦       ¦   ¦           ¦   ¦                   routes.py
+¦       ¦   ¦           ¦   ¦                   __init__.py
+¦       ¦   ¦           ¦   ¦                   
+¦       ¦   ¦           ¦   +---start
+¦       ¦   ¦           ¦       ¦   add_entities.py
+¦       ¦   ¦           ¦       ¦   
+¦       ¦   ¦           ¦       +---frontend
+¦       ¦   ¦           ¦           ¦   run_server.py
+¦       ¦   ¦           ¦           ¦   
+¦       ¦   ¦           ¦           +---quiz
+¦       ¦   ¦           ¦               ¦   __init__.py
+¦       ¦   ¦           ¦               ¦   
+¦       ¦   ¦           ¦               +---api
+¦       ¦   ¦           ¦               ¦       api.py
+¦       ¦   ¦           ¦               ¦       routes.py
+¦       ¦   ¦           ¦               ¦       __init__.py
+¦       ¦   ¦           ¦               ¦       
+¦       ¦   ¦           ¦               +---gcp
+¦       ¦   ¦           ¦               ¦       datastore.py
+¦       ¦   ¦           ¦               ¦       languageapi.py
+¦       ¦   ¦           ¦               ¦       pubsub.py
+¦       ¦   ¦           ¦               ¦       spanner.py
+¦       ¦   ¦           ¦               ¦       storage.py
+¦       ¦   ¦           ¦               ¦       __init__.py
+¦       ¦   ¦           ¦               ¦       
+¦       ¦   ¦           ¦               +---webapp
+¦       ¦   ¦           ¦                       questions.py
+¦       ¦   ¦           ¦                       routes.py
+¦       ¦   ¦           ¦                       __init__.py
+¦       ¦   ¦           ¦                       
+¦       ¦   ¦           +---cloudstorage
+¦       ¦   ¦           ¦   +---end
+¦       ¦   ¦           ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦           ¦   ¦   ¦   run_server.py
+¦       ¦   ¦           ¦   ¦   ¦   
+¦       ¦   ¦           ¦   ¦   +---quiz
+¦       ¦   ¦           ¦   ¦       ¦   __init__.py
+¦       ¦   ¦           ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦       +---api
+¦       ¦   ¦           ¦   ¦       ¦       api.py
+¦       ¦   ¦           ¦   ¦       ¦       routes.py
+¦       ¦   ¦           ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦       +---gcp
+¦       ¦   ¦           ¦   ¦       ¦       datastore.py
+¦       ¦   ¦           ¦   ¦       ¦       storage.py
+¦       ¦   ¦           ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦       +---webapp
+¦       ¦   ¦           ¦   ¦               questions.py
+¦       ¦   ¦           ¦   ¦               routes.py
+¦       ¦   ¦           ¦   ¦               __init__.py
+¦       ¦   ¦           ¦   ¦               
+¦       ¦   ¦           ¦   +---start
+¦       ¦   ¦           ¦       ¦   add_entities.py
+¦       ¦   ¦           ¦       ¦   run_server.py
+¦       ¦   ¦           ¦       ¦   
+¦       ¦   ¦           ¦       +---quiz
+¦       ¦   ¦           ¦           ¦   __init__.py
+¦       ¦   ¦           ¦           ¦   
+¦       ¦   ¦           ¦           +---api
+¦       ¦   ¦           ¦           ¦       api.py
+¦       ¦   ¦           ¦           ¦       routes.py
+¦       ¦   ¦           ¦           ¦       __init__.py
+¦       ¦   ¦           ¦           ¦       
+¦       ¦   ¦           ¦           +---gcp
+¦       ¦   ¦           ¦           ¦       datastore.py
+¦       ¦   ¦           ¦           ¦       storage.py
+¦       ¦   ¦           ¦           ¦       __init__.py
+¦       ¦   ¦           ¦           ¦       
+¦       ¦   ¦           ¦           +---webapp
+¦       ¦   ¦           ¦                   questions.py
+¦       ¦   ¦           ¦                   routes.py
+¦       ¦   ¦           ¦                   __init__.py
+¦       ¦   ¦           ¦                   
+¦       ¦   ¦           +---datastore
+¦       ¦   ¦           ¦   +---bonus
+¦       ¦   ¦           ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦           ¦   ¦   ¦   run_server.py
+¦       ¦   ¦           ¦   ¦   ¦   
+¦       ¦   ¦           ¦   ¦   +---quiz
+¦       ¦   ¦           ¦   ¦       ¦   __init__.py
+¦       ¦   ¦           ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦       +---api
+¦       ¦   ¦           ¦   ¦       ¦       api.py
+¦       ¦   ¦           ¦   ¦       ¦       routes.py
+¦       ¦   ¦           ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦       +---gcp
+¦       ¦   ¦           ¦   ¦       ¦       datastore.py
+¦       ¦   ¦           ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦       +---webapp
+¦       ¦   ¦           ¦   ¦               questions.py
+¦       ¦   ¦           ¦   ¦               routes.py
+¦       ¦   ¦           ¦   ¦               __init__.py
+¦       ¦   ¦           ¦   ¦               
+¦       ¦   ¦           ¦   +---end
+¦       ¦   ¦           ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦           ¦   ¦   ¦   run_server.py
+¦       ¦   ¦           ¦   ¦   ¦   
+¦       ¦   ¦           ¦   ¦   +---quiz
+¦       ¦   ¦           ¦   ¦       ¦   __init__.py
+¦       ¦   ¦           ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦       +---api
+¦       ¦   ¦           ¦   ¦       ¦       api.py
+¦       ¦   ¦           ¦   ¦       ¦       routes.py
+¦       ¦   ¦           ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦       +---gcp
+¦       ¦   ¦           ¦   ¦       ¦       datastore.py
+¦       ¦   ¦           ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦       +---webapp
+¦       ¦   ¦           ¦   ¦               questions.py
+¦       ¦   ¦           ¦   ¦               routes.py
+¦       ¦   ¦           ¦   ¦               __init__.py
+¦       ¦   ¦           ¦   ¦               
+¦       ¦   ¦           ¦   +---start
+¦       ¦   ¦           ¦       ¦   run_server.py
+¦       ¦   ¦           ¦       ¦   
+¦       ¦   ¦           ¦       +---quiz
+¦       ¦   ¦           ¦           ¦   __init__.py
+¦       ¦   ¦           ¦           ¦   
+¦       ¦   ¦           ¦           +---api
+¦       ¦   ¦           ¦           ¦       api.py
+¦       ¦   ¦           ¦           ¦       routes.py
+¦       ¦   ¦           ¦           ¦       __init__.py
+¦       ¦   ¦           ¦           ¦       
+¦       ¦   ¦           ¦           +---gcp
+¦       ¦   ¦           ¦           ¦       datastore.py
+¦       ¦   ¦           ¦           ¦       __init__.py
+¦       ¦   ¦           ¦           ¦       
+¦       ¦   ¦           ¦           +---webapp
+¦       ¦   ¦           ¦                   questions.py
+¦       ¦   ¦           ¦                   routes.py
+¦       ¦   ¦           ¦                   __init__.py
+¦       ¦   ¦           ¦                   
+¦       ¦   ¦           +---devenv
+¦       ¦   ¦           ¦       list-gce-instances.py
+¦       ¦   ¦           ¦       server.py
+¦       ¦   ¦           ¦       
+¦       ¦   ¦           +---firebase
+¦       ¦   ¦           ¦   +---end
+¦       ¦   ¦           ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦           ¦   ¦   ¦   run_server.py
+¦       ¦   ¦           ¦   ¦   ¦   
+¦       ¦   ¦           ¦   ¦   +---quiz
+¦       ¦   ¦           ¦   ¦       ¦   __init__.py
+¦       ¦   ¦           ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦       +---api
+¦       ¦   ¦           ¦   ¦       ¦       api.py
+¦       ¦   ¦           ¦   ¦       ¦       routes.py
+¦       ¦   ¦           ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦       +---gcp
+¦       ¦   ¦           ¦   ¦       ¦       datastore.py
+¦       ¦   ¦           ¦   ¦       ¦       storage.py
+¦       ¦   ¦           ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦       +---webapp
+¦       ¦   ¦           ¦   ¦               questions.py
+¦       ¦   ¦           ¦   ¦               routes.py
+¦       ¦   ¦           ¦   ¦               __init__.py
+¦       ¦   ¦           ¦   ¦               
+¦       ¦   ¦           ¦   +---start
+¦       ¦   ¦           ¦       ¦   add_entities.py
+¦       ¦   ¦           ¦       ¦   run_server.py
+¦       ¦   ¦           ¦       ¦   
+¦       ¦   ¦           ¦       +---quiz
+¦       ¦   ¦           ¦           ¦   __init__.py
+¦       ¦   ¦           ¦           ¦   
+¦       ¦   ¦           ¦           +---api
+¦       ¦   ¦           ¦           ¦       api.py
+¦       ¦   ¦           ¦           ¦       routes.py
+¦       ¦   ¦           ¦           ¦       __init__.py
+¦       ¦   ¦           ¦           ¦       
+¦       ¦   ¦           ¦           +---gcp
+¦       ¦   ¦           ¦           ¦       datastore.py
+¦       ¦   ¦           ¦           ¦       storage.py
+¦       ¦   ¦           ¦           ¦       __init__.py
+¦       ¦   ¦           ¦           ¦       
+¦       ¦   ¦           ¦           +---webapp
+¦       ¦   ¦           ¦                   questions.py
+¦       ¦   ¦           ¦                   routes.py
+¦       ¦   ¦           ¦                   __init__.py
+¦       ¦   ¦           ¦                   
+¦       ¦   ¦           +---kubernetesengine
+¦       ¦   ¦           ¦   +---bonus
+¦       ¦   ¦           ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦           ¦   ¦   ¦   
+¦       ¦   ¦           ¦   ¦   +---answer_backend
+¦       ¦   ¦           ¦   ¦   ¦   +---quiz
+¦       ¦   ¦           ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦   ¦       +---console
+¦       ¦   ¦           ¦   ¦   ¦       ¦       worker.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦   ¦       +---gcp
+¦       ¦   ¦           ¦   ¦   ¦               pubsub.py
+¦       ¦   ¦           ¦   ¦   ¦               spanner.py
+¦       ¦   ¦           ¦   ¦   ¦               __init__.py
+¦       ¦   ¦           ¦   ¦   ¦               
+¦       ¦   ¦           ¦   ¦   +---backend
+¦       ¦   ¦           ¦   ¦   ¦   +---quiz
+¦       ¦   ¦           ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦   ¦       +---console
+¦       ¦   ¦           ¦   ¦   ¦       ¦       worker.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦   ¦       +---gcp
+¦       ¦   ¦           ¦   ¦   ¦               languageapi.py
+¦       ¦   ¦           ¦   ¦   ¦               pubsub.py
+¦       ¦   ¦           ¦   ¦   ¦               spanner.py
+¦       ¦   ¦           ¦   ¦   ¦               __init__.py
+¦       ¦   ¦           ¦   ¦   ¦               
+¦       ¦   ¦           ¦   ¦   +---frontend
+¦       ¦   ¦           ¦   ¦       ¦   run_server.py
+¦       ¦   ¦           ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦       +---quiz
+¦       ¦   ¦           ¦   ¦           ¦   __init__.py
+¦       ¦   ¦           ¦   ¦           ¦   
+¦       ¦   ¦           ¦   ¦           +---api
+¦       ¦   ¦           ¦   ¦           ¦       api.py
+¦       ¦   ¦           ¦   ¦           ¦       routes.py
+¦       ¦   ¦           ¦   ¦           ¦       __init__.py
+¦       ¦   ¦           ¦   ¦           ¦       
+¦       ¦   ¦           ¦   ¦           +---gcp
+¦       ¦   ¦           ¦   ¦           ¦       datastore.py
+¦       ¦   ¦           ¦   ¦           ¦       languageapi.py
+¦       ¦   ¦           ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦           ¦   ¦           ¦       spanner.py
+¦       ¦   ¦           ¦   ¦           ¦       storage.py
+¦       ¦   ¦           ¦   ¦           ¦       __init__.py
+¦       ¦   ¦           ¦   ¦           ¦       
+¦       ¦   ¦           ¦   ¦           +---webapp
+¦       ¦   ¦           ¦   ¦                   questions.py
+¦       ¦   ¦           ¦   ¦                   routes.py
+¦       ¦   ¦           ¦   ¦                   __init__.py
+¦       ¦   ¦           ¦   ¦                   
+¦       ¦   ¦           ¦   +---end
+¦       ¦   ¦           ¦   ¦   ¦   add_entities.py
+¦       ¦   ¦           ¦   ¦   ¦   
+¦       ¦   ¦           ¦   ¦   +---backend
+¦       ¦   ¦           ¦   ¦   ¦   +---quiz
+¦       ¦   ¦           ¦   ¦   ¦       ¦   __init__.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦   ¦       +---console
+¦       ¦   ¦           ¦   ¦   ¦       ¦       worker.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦       __init__.py
+¦       ¦   ¦           ¦   ¦   ¦       ¦       
+¦       ¦   ¦           ¦   ¦   ¦       +---gcp
+¦       ¦   ¦           ¦   ¦   ¦               languageapi.py
+¦       ¦   ¦           ¦   ¦   ¦               pubsub.py
+¦       ¦   ¦           ¦   ¦   ¦               spanner.py
+¦       ¦   ¦           ¦   ¦   ¦               __init__.py
+¦       ¦   ¦           ¦   ¦   ¦               
+¦       ¦   ¦           ¦   ¦   +---frontend
+¦       ¦   ¦           ¦   ¦       ¦   run_server.py
+¦       ¦   ¦           ¦   ¦       ¦   
+¦       ¦   ¦           ¦   ¦       +---quiz
+¦       ¦   ¦           ¦   ¦           ¦   __init__.py
+¦       ¦   ¦           ¦   ¦           ¦   
+¦       ¦   ¦           ¦   ¦           +---api
+¦       ¦   ¦           ¦   ¦           ¦       api.py
+¦       ¦   ¦           ¦   ¦           ¦       routes.py
+¦       ¦   ¦           ¦   ¦           ¦       __init__.py
+¦       ¦   ¦           ¦   ¦           ¦       
+¦       ¦   ¦           ¦   ¦           +---gcp
+¦       ¦   ¦           ¦   ¦           ¦       datastore.py
+¦       ¦   ¦           ¦   ¦           ¦       pubsub.py
+¦       ¦   ¦           ¦   ¦           ¦       storage.py
+¦       ¦   ¦           ¦   ¦           ¦       __init__.py
+¦       ¦   ¦           ¦   ¦           ¦       
+¦       ¦   ¦           ¦   ¦           +---webapp
+¦       ¦   ¦           ¦   ¦                   questions.py
+¦       ¦   ¦           ¦   ¦                   routes.py
+¦       ¦   ¦           ¦   ¦                   __init__.py
+¦       ¦   ¦           ¦   ¦                   
+¦       ¦   ¦           ¦   +---start
+¦       ¦   ¦           ¦       ¦   add_entities.py
+¦       ¦   ¦           ¦       ¦   
+¦       ¦   ¦           ¦       +---backend
+¦       ¦   ¦           ¦       ¦   +---quiz
+¦       ¦   ¦           ¦       ¦       ¦   __init__.py
+¦       ¦   ¦           ¦       ¦       ¦   
+¦       ¦   ¦           ¦       ¦       +---console
+¦       ¦   ¦           ¦       ¦       ¦       worker.py
+¦       ¦   ¦           ¦       ¦       ¦       __init__.py
+¦       ¦   ¦           ¦       ¦       ¦       
+¦       ¦   ¦           ¦       ¦       +---gcp
+¦       ¦   ¦           ¦       ¦               languageapi.py
+¦       ¦   ¦           ¦       ¦               pubsub.py
+¦       ¦   ¦           ¦       ¦               spanner.py
+¦       ¦   ¦           ¦       ¦               __init__.py
+¦       ¦   ¦           ¦       ¦               
+¦       ¦   ¦           ¦       +---frontend
+¦       ¦   ¦           ¦           ¦   run_server.py
+¦       ¦   ¦           ¦           ¦   
+¦       ¦   ¦           ¦           +---quiz
+¦       ¦   ¦           ¦               ¦   __init__.py
+¦       ¦   ¦           ¦               ¦   
+¦       ¦   ¦           ¦               +---api
+¦       ¦   ¦           ¦               ¦       api.py
+¦       ¦   ¦           ¦               ¦       routes.py
+¦       ¦   ¦           ¦               ¦       __init__.py
+¦       ¦   ¦           ¦               ¦       
+¦       ¦   ¦           ¦               +---gcp
+¦       ¦   ¦           ¦               ¦       datastore.py
+¦       ¦   ¦           ¦               ¦       pubsub.py
+¦       ¦   ¦           ¦               ¦       storage.py
+¦       ¦   ¦           ¦               ¦       __init__.py
+¦       ¦   ¦           ¦               ¦       
+¦       ¦   ¦           ¦               +---webapp
+¦       ¦   ¦           ¦                       questions.py
+¦       ¦   ¦           ¦                       routes.py
+¦       ¦   ¦           ¦                       __init__.py
+¦       ¦   ¦           ¦                       
+¦       ¦   ¦           +---pubsub-languageapi-spanner
+¦       ¦   ¦               +---bonus
+¦       ¦   ¦               ¦   ¦   add_entities.py
+¦       ¦   ¦               ¦   ¦   run_server.py
+¦       ¦   ¦               ¦   ¦   
+¦       ¦   ¦               ¦   +---quiz
+¦       ¦   ¦               ¦       ¦   __init__.py
+¦       ¦   ¦               ¦       ¦   
+¦       ¦   ¦               ¦       +---api
+¦       ¦   ¦               ¦       ¦       api.py
+¦       ¦   ¦               ¦       ¦       routes.py
+¦       ¦   ¦               ¦       ¦       __init__.py
+¦       ¦   ¦               ¦       ¦       
+¦       ¦   ¦               ¦       +---console
+¦       ¦   ¦               ¦       ¦       worker.py
+¦       ¦   ¦               ¦       ¦       __init__.py
+¦       ¦   ¦               ¦       ¦       
+¦       ¦   ¦               ¦       +---gcp
+¦       ¦   ¦               ¦       ¦       datastore.py
+¦       ¦   ¦               ¦       ¦       languageapi.py
+¦       ¦   ¦               ¦       ¦       pubsub.py
+¦       ¦   ¦               ¦       ¦       spanner.py
+¦       ¦   ¦               ¦       ¦       storage.py
+¦       ¦   ¦               ¦       ¦       __init__.py
+¦       ¦   ¦               ¦       ¦       
+¦       ¦   ¦               ¦       +---webapp
+¦       ¦   ¦               ¦               questions.py
+¦       ¦   ¦               ¦               routes.py
+¦       ¦   ¦               ¦               __init__.py
+¦       ¦   ¦               ¦               
+¦       ¦   ¦               +---end
+¦       ¦   ¦               ¦   ¦   add_entities.py
+¦       ¦   ¦               ¦   ¦   run_server.py
+¦       ¦   ¦               ¦   ¦   
+¦       ¦   ¦               ¦   +---quiz
+¦       ¦   ¦               ¦       ¦   __init__.py
+¦       ¦   ¦               ¦       ¦   
+¦       ¦   ¦               ¦       +---api
+¦       ¦   ¦               ¦       ¦       api.py
+¦       ¦   ¦               ¦       ¦       routes.py
+¦       ¦   ¦               ¦       ¦       __init__.py
+¦       ¦   ¦               ¦       ¦       
+¦       ¦   ¦               ¦       +---console
+¦       ¦   ¦               ¦       ¦       worker.py
+¦       ¦   ¦               ¦       ¦       __init__.py
+¦       ¦   ¦               ¦       ¦       
+¦       ¦   ¦               ¦       +---gcp
+¦       ¦   ¦               ¦       ¦       datastore.py
+¦       ¦   ¦               ¦       ¦       languageapi.py
+¦       ¦   ¦               ¦       ¦       pubsub.py
+¦       ¦   ¦               ¦       ¦       spanner.py
+¦       ¦   ¦               ¦       ¦       storage.py
+¦       ¦   ¦               ¦       ¦       __init__.py
+¦       ¦   ¦               ¦       ¦       
+¦       ¦   ¦               ¦       +---webapp
+¦       ¦   ¦               ¦               questions.py
+¦       ¦   ¦               ¦               routes.py
+¦       ¦   ¦               ¦               __init__.py
+¦       ¦   ¦               ¦               
+¦       ¦   ¦               +---start
+¦       ¦   ¦                   ¦   add_entities.py
+¦       ¦   ¦                   ¦   run_server.py
+¦       ¦   ¦                   ¦   
+¦       ¦   ¦                   +---quiz
+¦       ¦   ¦                       ¦   __init__.py
+¦       ¦   ¦                       ¦   
+¦       ¦   ¦                       +---api
+¦       ¦   ¦                       ¦       api.py
+¦       ¦   ¦                       ¦       routes.py
+¦       ¦   ¦                       ¦       __init__.py
+¦       ¦   ¦                       ¦       
+¦       ¦   ¦                       +---console
+¦       ¦   ¦                       ¦       worker.py
+¦       ¦   ¦                       ¦       __init__.py
+¦       ¦   ¦                       ¦       
+¦       ¦   ¦                       +---gcp
+¦       ¦   ¦                       ¦       datastore.py
+¦       ¦   ¦                       ¦       languageapi.py
+¦       ¦   ¦                       ¦       pubsub.py
+¦       ¦   ¦                       ¦       spanner.py
+¦       ¦   ¦                       ¦       storage.py
+¦       ¦   ¦                       ¦       __init__.py
+¦       ¦   ¦                       ¦       
+¦       ¦   ¦                       +---webapp
+¦       ¦   ¦                               questions.py
+¦       ¦   ¦                               routes.py
+¦       ¦   ¦                               __init__.py
+¦       ¦   ¦                               
+¦       ¦   +---dialogflow-chatbot
+¦       ¦   ¦   +---notebooks
+¦       ¦   ¦   ¦       DialogFlow.ipynb
+¦       ¦   ¦   ¦       IntentHealthCheck.ipynb
+¦       ¦   ¦   ¦       ProcessHandbook.ipynb
+¦       ¦   ¦   ¦       ProcessSynonyms.ipynb
+¦       ¦   ¦   ¦       webhook.ipynb
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---webhook
+¦       ¦   ¦           appengine_config.py
+¦       ¦   ¦           main.py
+¦       ¦   ¦           
+¦       ¦   +---dw-pso
+¦       ¦   ¦   +---dataflow_python_examples
+¦       ¦   ¦           datastore_schema_import.py
+¦       ¦   ¦           data_enrichment.py
+¦       ¦   ¦           data_ingestion.py
+¦       ¦   ¦           data_ingestion_configurable.py
+¦       ¦   ¦           data_lake_to_mart.py
+¦       ¦   ¦           data_lake_to_mart_cogroupbykey.py
+¦       ¦   ¦           data_transformation.py
+¦       ¦   ¦           image_labels.py
+¦       ¦   ¦           __init__.py
+¦       ¦   ¦           
+¦       ¦   +---fast-and-lean-data-science
+¦       ¦   ¦       01_MNIST_TPU_Keras.ipynb
+¦       ¦   ¦       02_Dataset_playground.ipynb
+¦       ¦   ¦       02_Dataset_solution.ipynb
+¦       ¦   ¦       03_Flower_pictures_to_TFRecords.ipynb
+¦       ¦   ¦       04_Keras_Flowers_transfer_learning_playground.ipynb
+¦       ¦   ¦       04_Keras_Flowers_transfer_learning_solution.ipynb
+¦       ¦   ¦       05K_MNIST_TF20Keras_Tensorboard_playground.ipynb
+¦       ¦   ¦       05K_MNIST_TF20Keras_Tensorboard_solution.ipynb
+¦       ¦   ¦       07_Keras_Flowers_TPU_playground.ipynb
+¦       ¦   ¦       07_Keras_Flowers_TPU_solution.ipynb
+¦       ¦   ¦       07_Keras_Flowers_TPU_squeezenet.ipynb
+¦       ¦   ¦       07_Keras_Flowers_TPU_xception_fine_tuned_best.ipynb
+¦       ¦   ¦       08_Taxifare_Keras_FeatureColumns_playground.ipynb
+¦       ¦   ¦       08_Taxifare_Keras_FeatureColumns_solution.ipynb
+¦       ¦   ¦       09_lstm_keras_tpu.ipynb
+¦       ¦   ¦       colab_intro.ipynb
+¦       ¦   ¦       fairing_train.ipynb
+¦       ¦   ¦       jupyter_intro.ipynb
+¦       ¦   ¦       keras_flowers_customtrainloop_tf2.1.ipynb
+¦       ¦   ¦       keras_flowers_gputputpupod_tf2.1.ipynb
+¦       ¦   ¦       TPU-GPU optimized 104 flowers EfficientNetB6.ipynb
+¦       ¦   ¦       TPU-GPU optimized Jigsaw Multilingual BERT.ipynb
+¦       ¦   ¦       
+¦       ¦   +---machine_learning
+¦       ¦       +---asl
+¦       ¦           +---open_project
+¦       ¦               +---ASL_energy_prediction_models
+¦       ¦               ¦   +---meta_models
+¦       ¦               ¦       ¦   energy_meta_models.ipynb
+¦       ¦               ¦       ¦   
+¦       ¦               ¦       +---model_module
+¦       ¦               ¦           +---trainer
+¦       ¦               ¦                   model.py
+¦       ¦               ¦                   task.py
+¦       ¦               ¦                   __init__.py
+¦       ¦               ¦                   
+¦       ¦               +---ASL_youtube8m_models
+¦       ¦                   +---frame
+¦       ¦                   ¦   ¦   youtube_8m_frame_level.ipynb
+¦       ¦                   ¦   ¦   
+¦       ¦                   ¦   +---trainer
+¦       ¦                   ¦           model.py
+¦       ¦                   ¦           task.py
+¦       ¦                   ¦           __init__.py
+¦       ¦                   ¦           
+¦       ¦                   +---frame_using_datasets
+¦       ¦                   ¦   ¦   youtube_8m_frame_level_datasets.ipynb
+¦       ¦                   ¦   ¦   
+¦       ¦                   ¦   +---trainer
+¦       ¦                   ¦           model.py
+¦       ¦                   ¦           task.py
+¦       ¦                   ¦           __init__.py
+¦       ¦                   ¦           
+¦       ¦                   +---video
+¦       ¦                   ¦   ¦   youtube_8m_video_level.ipynb
+¦       ¦                   ¦   ¦   
+¦       ¦                   ¦   +---trainer
+¦       ¦                   ¦           model.py
+¦       ¦                   ¦           task.py
+¦       ¦                   ¦           __init__.py
+¦       ¦                   ¦           
+¦       ¦                   +---video_and_frame_using_datasets
+¦       ¦                       +---trainer
+¦       ¦                               model.py
+¦       ¦                               task.py
+¦       ¦                               __init__.py
+¦       ¦                               
+¦       +---CPB100
+¦           +---lab2b
+¦           ¦       transform.py
+¦           ¦       
+¦           +---lab4a
+¦           ¦       demandforecast.ipynb
+¦           ¦       demandforecast2.ipynb
+¦           ¦       
+¦           +---lab4c
+¦                   mlapis.ipynb
+¦                   
++---ML ENG Pipeline
+¦       BigQuery_ML_TFDV_Project.md
+¦       Dockerfile
+¦       GCP_ML_Portfolio.md
+¦       keras.ipynb
+¦       Running Pipelines on Vertex AI 1.png
+¦       tfdv_advanced_taxi.ipynb
+¦       tfdv_basic_spending.ipynb
+¦       train.py
+¦       Vertex AI Pipeline 2.png
+¦       Vertex_AI_Complete_Portfolio.md
+¦       
++---NLP
+¦       encoder_decoder.md
+¦       keras_for_text_classification.ipynb
+¦       keras_text_classification_vertex_ai.md
+¦       reusable_embeddings.ipynb
+¦       rnn_encoder_decoder.ipynb
+¦       text_classification_embeddings.md
+¦       
++---Recomendation System
+        als_bqml_hybrid.ipynb
+        content_based_by_hand (1).ipynb
+        content_based_by_hand.ipynb
+        
